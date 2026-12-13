@@ -1,5 +1,5 @@
 <h1 align="center">
-   <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=600&height=70&duration=4000&lines=Hi+there!+I'm+Bernardo+Kunz+👋;Senior+Software+Engineer;DevX+%C2%B7+Tooling+%C2%B7+AI+Engineering" />
+   <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=800&height=70&duration=4000&lines=Hi+there!+I'm+Bernardo+Kunz+👋;Senior+Software+Engineer;DevX+%C2%B7+Tooling+%C2%B7+Platform+%C2%B7+AI+Engineering" />
 </h1>
 
 <div align="center">
@@ -41,9 +41,10 @@ curl -fsSL vxc.versatile.sh/install | sh
 | [**agents-vault**](https://github.com/versatile-sh/agents-vault) | Account ledger for coding-agent harnesses: isolated Claude Code, Codex and Grok accounts, live limits. |
 | [**go-lint**](https://github.com/versatile-sh/go-lint) | One lint kit for Go repositories: generated golangci-lint config, drift check, custom analyzers. |
 
-## DevX · Tooling · AI Engineering
+## DevX · Tooling · Platform · AI Engineering
 
 - **DevX & Tooling:** fast Go tools (vxc, vtc, shinsoku) that keep the same verdict as the tools they replace.
+- **Platform:** shared engines and CI building blocks every repository runs on (connector-engine, bench-engine, go-lint).
 - **AI Engineering:** at **MeuControle.AI**, a Go orchestrator with tools, multi-provider routing, guardrails and evals on every push.
 
 ---
