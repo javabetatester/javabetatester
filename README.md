@@ -41,11 +41,7 @@ curl -fsSL vxc.versatile.sh/install | sh
 | [**agents-vault**](https://github.com/versatile-sh/agents-vault) | Account ledger for coding-agent harnesses: isolated Claude Code, Codex and Grok accounts, live limits. |
 | [**go-lint**](https://github.com/versatile-sh/go-lint) | One lint kit for Go repositories: generated golangci-lint config, drift check, custom analyzers. |
 
-## DevX · Tooling · Platform · AI Engineering
-
-- **DevX & Tooling:** fast Go tools (vxc, vtc, shinsoku) that keep the same verdict as the tools they replace.
-- **Platform:** shared engines and CI building blocks every repository runs on (connector-engine, bench-engine, go-lint).
-- **AI Engineering:** at **MeuControle.AI**, a Go orchestrator with tools, multi-provider routing, guardrails and evals on every push.
+<h3 align="center">DevX · Tooling · Platform · AI Engineering</h3>
 
 ---
 
