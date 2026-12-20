@@ -17,7 +17,7 @@
 
 ## vxc
 
-**High-performance Go tools, in the spirit of oxc.** Lint and format in milliseconds, with the same findings and byte-identical output as the tools they replace. Open source (MIT), latest release [v0.4.0](https://github.com/versatile-sh/vxc/releases/tag/v0.4.0).
+**High-performance Go tools, in the spirit of oxc.** Lint and format in milliseconds, with the same findings and byte-identical output as the tools they replace. Open source (MIT), latest release [v0.5.1](https://github.com/versatile-sh/vxc/releases/tag/v0.5.1).
 
 | Binary | Role |
 | --- | --- |
@@ -34,12 +34,10 @@ curl -fsSL vxc.versatile.sh/install | sh
 
 | Project | What it does |
 | --- | --- |
-| [**vtc**](https://github.com/versatile-sh/vtc) | Runs a Go project's full check faster with the same verdict: parallel isolated steps, balanced test shards, cached results. |
+| [**mitoshi**](https://github.com/versatile-sh/mitoshi) | Live x-ray of GitHub Actions runs: steps, progress, CPU and memory, shards, per-test times, regressions and AI-ready findings. [mitoshi.versatile.sh](https://mitoshi.versatile.sh) |
+| [**vtc**](https://github.com/versatile-sh/vtc) | Runs a Go project's full check faster with the same verdict: parallel isolated steps, balanced test shards, only what a change reaches, cached results. |
 | [**shinsoku**](https://github.com/versatile-sh/shinsoku) | Task runner with a trusted result cache for Go repositories. |
-| [**bench-engine**](https://github.com/versatile-sh/bench-engine) | Benchmark library and CLI: compare with confidence intervals, track history, gate regressions. |
-| [**connector-engine**](https://github.com/versatile-sh/connector-engine) | Connector store and MCP gateway for agents: per-function grants, approval on use, pinned definitions. |
-| [**agents-vault**](https://github.com/versatile-sh/agents-vault) | Account ledger for coding-agent harnesses: isolated Claude Code, Codex and Grok accounts, live limits. |
-| [**go-lint**](https://github.com/versatile-sh/go-lint) | One lint kit for Go repositories: generated golangci-lint config, drift check, custom analyzers. |
+| [**go-lint**](https://github.com/versatile-sh/go-lint) | One lint kit for Go repositories: a generated golangci-lint config, a drift check and custom `go/analysis` analyzers. |
 
 <h3 align="center">DevX · Tooling · Platform · AI Engineering</h3>
 
