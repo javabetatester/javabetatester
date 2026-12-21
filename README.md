@@ -17,11 +17,11 @@
 
 ## vxc
 
-**High-performance Go tools, in the spirit of oxc.** Lint and format in milliseconds, with the same findings and byte-identical output as the tools they replace. Open source (MIT), latest release [v0.5.1](https://github.com/versatile-sh/vxc/releases/tag/v0.5.1).
+**High-performance Go tools, in the spirit of oxc.** Lint and format in milliseconds, with the same findings and byte-identical output as the tools they replace. Open source (MIT), latest release [v0.6.0](https://github.com/versatile-sh/vxc/releases/tag/v0.6.0), with signed build provenance.
 
 | Binary | Role |
 | --- | --- |
-| **vxlint** | Linter. Syntax rules run as each file is parsed; typed `go/analysis` passes run per package over a persistent cache. Reads golangci-lint configs. |
+| **vxlint** | Linter. Syntax rules run as each file is parsed; typed `go/analysis` passes run per package over a persistent cache. Reads golangci-lint configs and follows golangci-lint 2.16.0. |
 | **vxfmt** | gofmt, gofumpt, goimports, gci and golines in a single pass, byte-identical to each. |
 
 ```sh
